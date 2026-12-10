@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projets | Sara - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="initialiser()">
+    <header>
+    <nav aria-label="Navigation principale">
+        <div class="ens">
+            <div class="logos" >
+                <span ><code>&lt;/&gt;</code></span>
+            </div>
+            <div class="logo">
+                <a href="index.html">Phos<span>.dev</span></a>
+            </div>
+        
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projects.html" class="active">Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <div id="maP" >
+                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </div>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="projects-section">
+            <div class="projects-intro">
+                <h1>Projets récents</h1>
+                <p class="lead">Une sélection de projets réels, de la plateforme complète à la vitrine. Chaque projet résout un besoin concret</p>
+            </div>
+
+            <!-- Grille de projets (2 colonnes pour laisser respirer le texte) -->
+            <div class="projects-grid">
+                
+                <!-- Projet 1 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">Plateforme web</span>
+                        <h2>BiblioSpace</h2>
+                        <p>Gestion de bibliothèque: ajout de livre, gestion des emprunts, recherche et suivi des lecteurs.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3 </span>
+                            <span>JavaScript</span>
+                            <span>PHP</span> 
+                            <span>MySQL</span> 
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>
+                <!-- Projet 2 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">Dépannage Express (projet de soutenance)</span>
+                        <h2>Mise en relation</h2>
+                        <p>Plateforme de mise en relation entre conducteurs en panne et mécaniciens les plus proches. En charge de la partie front-end.</p>
+                        <div class="project-tags">
+                            <span>React JS</span>
+                            <span>Tailwind CSS</span>
+                            
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 3 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">E- Commerce / Vitrine</span>
+                        <h2>CosyMart</h2>
+                        <p>Boutique en ligne : Catalogue produits, panier, page produit responsive.</p>
+                        <div class="project-tags">
+                            <span>React JS</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 4 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">Plateforme web</span>
+                        <h2>StopScam</h2>
+                        <p>Plateforme permettant de signaler les numéros, emails et liens suspects. Projet réalisé en binôme : partie back-end assurée par mon coéquipier, partie front-end par moi-même.</p>
+                        <div class="project-tags">
+                            <span>React JS</span>
+                            <span>Tailwind CSS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 5 -->
+                 <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">Plateforme web / Vitrine</span>
+                        <h2>Le Coin de l'Afrique</h2>
+                        <p>Site vitrine pour un restaurant : menu, présentation, formulaire de réservation.</p>
+                        <div class="project-tags">
+                            <span>HTML5 </span>
+                            <span>CSS3</span>
+                            <span>JavaScript</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Projet 6 -->
+                <article class="project-card">
+                    <div class="project-content">
+                        <span class="project-category">Plateforme web</span>
+                        <h2>Mon Portfolio</h2>
+                        <p>Conception intégrale de mon Portfolio.</p>
+                        <div class="project-tags">
+                            <span>HTML5</span>
+                            <span>CSS3 </span>
+                            <span>JavaScript</span>
+                            <span>PHP</span> 
+                            <span>MySQL</span> 
+                        </div>
+                        <div class="project-links">
+                            <a href="" class="prolinks">Code Github</a>
+                            <a href="" class="prolinks">Voir le site</a>
+                        </div>
+                    </div>
+                </article>               
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="inlo">
+                
+                <div>
+                    <p><strong>Phos.dev</strong> - Développeuse web</p>
+                </div>
+                
+                
+                <div>
+                    <div class="footer-links">
+                        <a href="./index.html">Accueil</a>
+                        <a href="./projects.html">Projets</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+
+                    <div class="footer-social">
+                        <a href="">Github</a>
+                        <a href="">LinkedIn</a>
+                        <a href="mailto:saragnambakpo@gmail.com">Email</a>
+                    </div>
+                </div>
+
+                 <div class="blo">
+                    <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
+                    <p class="eco-note">Site optimisé en écoconception.</p>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+
+</body>
+</html>

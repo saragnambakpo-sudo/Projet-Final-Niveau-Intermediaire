@@ -1,0 +1,25 @@
+Tu es un expert en design UX/UI, spécialisé en accessibilité (WCAG) et en éco-conception web. Reprends la structure du wireframe v1 du portfolio personnel et applique les optimisations strictes suivantes pour la v2 :
+
+1. Accessibilité (A11Y) :
+
+Tous les champs de formulaire du bloc Contact doivent avoir des balises <label> visibles et explicites associées aux entrées.
+
+Les boutons et liens doivent avoir des zones de clic claires (minimum 44x44px sur mobile) et inclure des attributs d'accessibilité (ex: aria-label pour le menu hamburger).
+
+Assurer une hiérarchie stricte et logique des titres (H1 unique pour le titre de la page, puis H2 pour les sections, puis H3 pour les cartes).
+
+2. Sobriété numérique (Éco-conception) :
+
+Design épuré "Low-Fidelity" : utilise uniquement des nuances de gris, du blanc et du noir. Pas de fioritures visuelles inutiles.
+
+Remplacer toutes les images lourdes ou illustrations décoratives par des placeholders textuels ou des boîtes vides avec une croix pour limiter la surcharge mentale et visuelle.
+
+Prioriser une typographie système standard lisible.
+
+3. Précisions d'alignement Responsive :
+
+Sur l'écran mobile, force le Header à garder le logo et l'icône hamburger sur une seule ligne horizontale (flex-direction: row avec espacement aux extrémités).
+
+Le menu mobile ouvert doit s'afficher sous forme de tiroir vertical propre sans couper le dernier lien (Contact).
+
+Les grilles complexes (3 colonnes pour les compétences, 2 colonnes pour les projets) doivent basculer automatiquement sur une seule colonne verticale (1fr) sur l'écran mobile.

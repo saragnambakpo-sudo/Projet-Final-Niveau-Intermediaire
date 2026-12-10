@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos | Sara - Portfolio</title>
+    <meta name="description" content="Découvrez le parcours de Sara, développeuse web.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="initialiser()">
+
+    <header>
+    <nav aria-label="Navigation principale">
+        <div class="ens">
+            <div class="logos" >
+                <span ><code>&lt;/&gt;</code></span>
+            </div>
+            <div class="logo">
+                <a href="index.html">Phos<span>.dev</span></a>
+            </div>
+        
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="about.html" class="active">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projects.html" >Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <div id="maP" >
+                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </div>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <!-- Section Présentation : Structure Asymétrique Haut de Gamme -->
+        <section class="about-hero">
+            <div class="about-hero-content">
+                <h1>À propos de moi</h1>
+                <p class="lead">Je suis Sara, développeuse web Fullstack basée à Parakou.</p>
+                
+                <div class="bio-block">
+                    <p>Diplômée en Informatique de Gestion, je crée des applications web complètes: des interfaces claires et modernes côté Frontend avec HTML, CSS, JavaScript et React.js,
+                    et une gestion de données fiable côté Backend avecPHP et MySQL.</p>
+                </div>
+            </div>
+            
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="assets/images/im.png" alt="Sara - Développeuse" width="500" height="250">
+                    <div class="badge-code">
+                        <code>&lt;dev/&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Section Valeurs : Grid de cartes modernes surélevées -->
+        <section class="about-hero">
+            <div class="about-hero-content">
+                <h1>Mon Parcours</h1>
+                <p class="lead">Mon crédo ? Créer des sites rapides, beaux et faciles à utiliser pour tout le monde.</p>
+                
+                <div class="bio-block">
+                    <p>J'utilise ce portfolio pour présenter mes projets réels. Au-délà du code , je fais attention à la qualité : code propore, site que marche sur mobile, et pages légères qui chargent vite.</p>
+                </div>
+            </div>
+            
+            <div class="about-hero-image">
+                <div class="code-window">
+                    <div class="window-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                        <span class="window-title">sara.json</span>
+                    </div>
+                <pre class="code-content"><code>{
+    <span class="key">"role"</span>: <span class="val">"Développeuse Web Fullstack"</span>,
+    <span class="key">"stack"</span>: [<span class="val">"HTML5"</span>, <span class="val">"CSS3"</span>, <span class="val">"JS"</span>,  <span class="val1">&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;"React.js"</span>, <span class="val">"PHP"</span>, <span class="val">"MySQL"</span>],
+    <span class="key">"focus"</span>: <span class="val">"Qualité & Accessibilité"</span>,
+    <span class="key">"statut"</span>: <span class="val">"Disponible pour poste/mission "</span>
+    }</code>
+</pre>
+                </div>
+            </div>
+        </section>
+
+       
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="inlo">
+                
+                <div>
+                    <p><strong>Phos.dev</strong> - Développeuse web</p>
+                </div>
+                
+                <div>
+                    <div class="footer-links">
+                        <a href="./index.html">Accueil</a>
+                        <a href="./projects.html">Projets</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+
+                    <div class="footer-social">
+                        <a href="">Github</a>
+                        <a href="">LinkedIn</a>
+                        <a href="mailto:saragnambakpo@gmail.com">Email</a>
+                    </div>
+                </div>
+
+                 <div class="blo">
+                    <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
+                    <p class="eco-note">Site optimisé en écoconception.</p>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

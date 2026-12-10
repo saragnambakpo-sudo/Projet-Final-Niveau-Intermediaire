@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compétences | Sara - Portfolio</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="initialiser()">
+
+    <header>
+    <nav aria-label="Navigation principale">
+        <div class="ens">
+            <div class="logos" >
+                <span ><code>&lt;/&gt;</code></span>
+            </div>
+            <div class="logo">
+                <a href="index.html">Phos<span>.dev</span></a>
+            </div>
+        
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="competences.html" class="active">Compétences</a></li>
+            <li><a href="projects.html" >Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <div id="maP" >
+                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </div>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        <section class="skills-section">
+            <div class="skills-intro">
+                <h1>Mes Compétences Techniques</h1>
+                <p class="lead">Les technologies que j'utilise pour concevoir des applications web complète, du designe à la mise en ligne.</p>
+            </div>
+
+            <!-- Grille de catégories -->
+            <div class="skills-grid">
+                
+                <!-- Bloc 1 : Frontend -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <span class="skills-num">01 /</span>
+                        <h2>Frontend</h2>
+                    </div>
+                    <ul class="skills-list">
+                        <li><strong>HTML5 & CSS3</strong> : Intégration sémantique, Flexbox, Grid, et respect des maquettes.</li>
+                        <li><strong>Frameworks CSS</strong> : Tailwind CSS et Bootstrap pour des interfaces rapides et responsives.</li>
+                        <li><strong>React</strong> : Création de composants réutilisables et gestion des états simples.</li>
+                        <li><strong>Connexion API</strong> : Récupération des données du Backend PHP avec Fetch, affichage dynamique.</li>
+                    </ul>
+                </div>
+
+                <!-- Bloc 2 : Backend-->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <span class="skills-num">02 /</span>
+                        <h2>Backend</h2>
+                    </div>
+                    <ul class="skills-list">
+                        <li><strong>PHP</strong> : Pages dynamiques, formulaires,sessions.</li>
+                        <li><strong>MySQL</strong> : Bases de données, requêtes, relations entre tables.</li>
+                        <li><strong>Laravel</strong> : En cours d'apprentissage.</li>
+                        <li><strong>Gestion des données</strong> : Création, lecture, modification et suppression des données(CRUD),connexion à la base de données.</li>
+                    </ul>
+                </div>
+
+                <!-- Bloc 3 : Outils & Méthode -->
+                <div class="skills-card">
+                    <div class="skills-header">
+                        <span class="skills-num">03 /</span>
+                        <h2>Outils & Méthodes</h2>
+                    </div>
+                    <ul class="skills-list">
+                        <li><strong>Git & Github</strong> : Branches, commits propres et hébergement sur GitHub.</li>
+                        <li><strong>Figma</strong> : Lecture et intégration de maquettes</li>
+                        <li><strong>Qualité Web</strong> : Site responsives, SEO de base, accessibilité.</li>
+                        <li><strong>Métode</strong> : Travail en équipe, suivi des tâches, respect des délais.</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="inlo">
+                
+                <div>
+                    <p><strong>Phos.dev</strong> - Développeuse web</p>
+                </div>
+                
+                
+                <div>
+                    <div class="footer-links">
+                        <a href="./index.html">Accueil</a>
+                        <a href="./projects.html">Projets</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+
+                    <div class="footer-social">
+                        <a href="">Github</a>
+                        <a href="">LinkedIn</a>
+                        <a href="mailto:saragnambakpo@gmail.com">Email</a>
+                    </div>
+                </div>
+
+                 <div class="blo">
+                    <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
+                    <p class="eco-note">Site optimisé en écoconception.</p>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+
+    <script src="js/app.js" defer></script>
+</body>
+</html>

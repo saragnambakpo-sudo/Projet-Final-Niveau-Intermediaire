@@ -1,0 +1,27 @@
+Tu es designer UX. Génère un wireframe low-fidelity d’un portfolio personnel pour un développeur web.
+
+Écrans à générer :
+
+Accueil (Desktop + Mobile)
+
+À propos / Compétences (Desktop + Mobile)
+
+Projets (Desktop + Mobile)
+
+Contact (Desktop + Mobile)
+
+Sections et composants à inclure :
+
+Header/Nav : Logo "Sara.Dev" à gauche, liens de navigation à droite. Sur mobile, la navigation se transforme en menu hamburger.
+
+Hero Section : Un titre principal H1 accrocheur, un court texte de présentation et un bouton d'action (CTA) "Voir mes projets".
+
+À propos : Une section présentant le profil avec une grille d'objectifs d'intégration (Structure, Design, Logique).
+
+Compétences : Une grille propre à 3 colonnes affichant des listes textuelles de savoir-faire (Frontend, Outils, Qualité) sans barres de progression.
+
+Projets : Une grille à 2 colonnes présentant des cartes de projets épurées avec des badges/tags pour les technologies utilisées.
+
+Contact : Une mise en page asymétrique avec un formulaire à gauche (Nom, Email, Objet, Message) et les infos directes à droite (Localisation, Disponibilités, Liens).
+
+Footer : Un pied de page simple avec la mention de copyright.

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sara | Développeuse Web - Portfolio</title>
+    <!-- Balise méta description pour le SEO et l'écoconception (clarté) -->
+    <meta name="description" content="Découvrez le portfolio de Sara, développeuse web passionnée par le design et l'écoconception.">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body onload="initialiser()">
+
+    <header>
+    <nav aria-label="Navigation principale">
+        <div class="ens">
+            <div class="logos" >
+                <span ><code>&lt;/&gt;</code></span>
+            </div>
+            <div class="logo">
+                <a href="index.html">Phos<span>.dev</span></a>
+            </div>
+        
+        </div>
+
+        <input type="checkbox" id="menu-toggle" class="menu-checkbox">
+        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </label>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Accueil</a></li>
+            <li><a href="about.html">À propos</a></li>
+            <li><a href="competences.html">Compétences</a></li>
+            <li><a href="projects.html" >Projets</a></li>
+            <li><a href="contact.html">Contact</a></li>
+
+            <div id="maP" >
+                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </div>
+        </ul>
+    </nav>
+</header>
+
+    <main>
+        
+        <!-- Section HERO avec la structure adaptée -->
+        <section class="hero" id="accueil">
+            <div class="hero-content">
+
+                <p class="greeting">Hello, moi c'est</p>
+                <h1><span class="text-main">Phoebe</span> <span class="text-accent">Sara</span></h1>
+        
+                <h2 class="subtitle">
+                    Développeuse Fullstack + UX Designer. Je traduis des idées de design en applications web modernes, interactives et performantes.
+                </h2>
+        
+                <p class="description">
+                    Je crée des applications web modernes avec React.js, Tailwind CSS côté Frontend, et PHP/MySQL côté Backend : rapides, belles et faciles à utilisé.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="projects.html" class="btn-cta">Voir mes projets</a>
+                    <a href="../Phos-CV.pdf" target="_blank" class="btn-secondary" download>Télécharger mon CV</a>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="image-wrapper">
+                    <img src="assets/images/im.png" alt="Sara - Développeuse" width="500" height="250">
+                    <div class="badge-code">
+                        <code>&lt;dev/&gt;</code>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Petite section de transition vers le reste du site -->
+        <section class="featured-section">
+            <h2>Ce que je vous propose</h2>
+            <div class="featured-grid">
+                
+                <!-- Carte 1 : Compétences -->
+                <div class="featured-card">
+                    <h3>Compétences</h3>
+                    <p>Intégration d'interfaces modernes et responsives avec une attention particulière à l'accessibilité.</p>
+                    <a href="competences.html" class="card-link">Découvrir mes technos &rarr;</a>
+                </div>
+
+                <!-- Carte 2 : Réalisations -->
+                <div class="featured-card">
+                    <h3>Projets Récents</h3>
+                    <p>Développement d'applications web fluides, optimisées pour la performance et le Green IT.</p>
+                    <a href="projects.html" class="card-link">Voir mes réalisations &rarr;</a>
+                </div>
+
+                <!-- Carte 3 : Approche -->
+                <div class="featured-card">
+                    <h3>Mon Engagement</h3>
+                    <p>Concevoir des sites qui respectent les standards du web sans alourdir la planète.</p>
+                    <a href="about.html" class="card-link">En savoir plus &rarr;</a>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Pied de page officiel -->
+    <footer>
+        <div class="footer-content">
+            <div class="inlo">
+                
+                <div>
+                    <p><strong>Phos.dev</strong> - Développeuse web</p>
+                </div>
+                
+                
+                <div>
+                    <div class="footer-links">
+                        <a href="./index.html">Accueil</a>
+                        <a href="./projects.html">Projets</a>
+                        <a href="./contact.html">Contact</a>
+                    </div>
+
+                    <div class="footer-social">
+                        <a href="">Github</a>
+                        <a href="">LinkedIn</a>
+                        <a href="mailto:saragnambakpo@gmail.com">Email</a>
+                    </div>
+                </div>
+
+                 <div class="blo">
+                    <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
+                    <p class="eco-note">Site optimisé en écoconception.</p>
+                </div>
+            </div>
+           
+        </div>
+    </footer>
+
+    <!-- Chargement du script JS en fin de page -->
+    <script src="js/app.js" defer></script>
+</body>
+</html>
