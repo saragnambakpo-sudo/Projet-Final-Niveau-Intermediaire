@@ -77,7 +77,7 @@ function appliquerTheme(theme){
     var bouton = document.getElementById('b1');
     if(bouton){
         if(theme === 'nuit'){
-        bouton.textContent = 'Mode Éclairé';
+        bouton.textContent = 'Mode Clair';
     }else{
         bouton.textContent = 'Mode Sombre';
     }

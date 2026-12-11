@@ -1216,4 +1216,50 @@ body.nuit {
     
  }
 
-   
+   /* Texte foncé sur les boutons turquoise */
+.btn-cta, .btn-submit, .btn-submittele, .prolinks, #b1 {
+    color: #111;
+}
+.btn-submit:hover, .btn-submittele:hover {
+    color: #fff; /* car le fond devient foncé au survol */
+}
+
+/* Bouton « Code GitHub » en contour */
+.prolinks {
+    border: 2px solid var(--primary-color);
+}
+.prolinks.btn-contour {
+    background: transparent;
+    color: var(--primary-color);
+}
+
+/* Turquoise plus foncé en mode clair */
+body:not(.nuit) .logo span,
+body:not(.nuit) .text-accent,
+body:not(.nuit) .nav-links li a.active,
+body:not(.nuit) .nav-links li a:hover,
+body:not(.nuit) .card-link,
+body:not(.nuit) .contact-intro h1,
+body:not(.nuit) .project-category,
+body:not(.nuit) .skills-num,
+body:not(.nuit) .social-links a,
+body:not(.nuit) .prolinks.btn-contour {
+    color: #00ced1;
+}
+
+/* Captures des projets */
+.capture {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 8px;
+    margin-bottom: 1.5rem;
+}
+
+/* Menu aligné sur ordinateur */
+@media (min-width: 769px) {
+    .nav-links {
+        align-items: center;
+    }
+}
