@@ -65,6 +65,30 @@ document.addEventListener('DOMContentLoaded', () => {
             }
         });
     }
+
+        // 4. MESSAGE DE RETOUR APRÈS L'ENVOI DU FORMULAIRE
+    // (ne fait rien sur les pages qui n'ont pas la zone de message)
+    const zoneRetour = document.getElementById('retour-formulaire');
+    if (zoneRetour) {
+        const params = new URLSearchParams(window.location.search);
+
+        if (params.get('success') === '1') {
+            zoneRetour.textContent = 'Merci ! Votre message a bien été envoyé. Je vous réponds sous 24h.';
+            zoneRetour.classList.add('retour-ok');
+            zoneRetour.hidden = false;
+        } else if (params.get('error') === '1') {
+            zoneRetour.textContent = "Votre message n'a pas pu être envoyé. Vérifiez les champs et réessayez.";
+            zoneRetour.classList.add('retour-erreur');
+            zoneRetour.hidden = false;
+        }
+
+        // Après l'affichage : on nettoie l'adresse et on masque le bandeau au bout de 8 secondes
+        if (!zoneRetour.hidden) {
+            history.replaceState(null, '', window.location.pathname);
+            zoneRetour.scrollIntoView({ behavior: 'smooth', block: 'center' });
+            setTimeout(() => { zoneRetour.hidden = true; }, 8000);
+        }
+    }
 });
 
 // Applique le thème au body et le sauvegarde dans localStorage
@@ -85,12 +109,10 @@ function appliquerTheme(theme){
 }
 
 function basculerTheme(){
-    // Si on est déjà en nuit, on passe en jour
-    var actuel = localStorage.getItem('theme')
-    if(actuel === 'jour'){
-        appliquerTheme('nuit');
-    }else{
+    if (document.body.classList.contains('nuit')) {
         appliquerTheme('jour');
+    } else {
+        appliquerTheme('nuit');
     }
 }
 

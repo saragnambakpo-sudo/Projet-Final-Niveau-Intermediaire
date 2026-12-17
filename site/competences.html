@@ -3,40 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Compétences | Sara - Portfolio</title>
+    <title>Compétences | Phoebe Sara - Portfolio</title>
+    <meta name="description" content="Compétences techniques de Phoebe Sara : HTML, CSS, JavaScript, React, Tailwind CSS, PHP, MySQL, Git et Figma.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body onload="initialiser()">
 
     <header>
     <nav aria-label="Navigation principale">
         <div class="ens">
-            <div class="logos" >
-                <span ><code>&lt;/&gt;</code></span>
+            <div class="logos">
+                <span><code>&lt;/&gt;</code></span>
             </div>
             <div class="logo">
                 <a href="index.html">Phos<span>.dev</span></a>
             </div>
-        
         </div>
 
         <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+        <label for="menu-toggle" class="hamburger-button">
+            <span class="sr-only">Ouvrir le menu</span>
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </label>
 
         <ul class="nav-links">
-            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="index.html">Accueil</a></li>
             <li><a href="about.html">À propos</a></li>
-            <li><a href="competences.html" class="active">Compétences</a></li>
-            <li><a href="projects.html" >Projets</a></li>
+            <li><a href="competences.html" class="active" aria-current="page">Compétences</a></li>
+            <li><a href="projects.html">Projets</a></li>
             <li><a href="contact.html">Contact</a></li>
 
-            <div id="maP" >
-                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
-            </div>
+            <li id="maP">
+                <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </li>
         </ul>
     </nav>
 </header>
@@ -48,17 +50,15 @@
                 <p class="lead">Les technologies que j'utilise pour concevoir des applications web complètes, du design à la mise en ligne.</p>
             </div>
 
-            <!-- Grille de catégories -->
             <div class="skills-grid">
-                
-                <!-- Bloc 1 : Frontend -->
+
                 <div class="skills-card">
                     <div class="skills-header">
                         <span class="skills-num">01 /</span>
                         <h2>Frontend</h2>
                     </div>
                     <ul class="skills-list">
-                        <li><strong>HTML5 & CSS3</strong> : Intégration sémantique, Flexbox, Grid, et respect des maquettes.</li>
+                        <li><strong>HTML5 &amp; CSS3</strong> : Intégration sémantique, Flexbox, Grid, et respect des maquettes.</li>
                         <li><strong>Frameworks CSS</strong> : Tailwind CSS et Bootstrap pour des interfaces rapides et responsives.</li>
                         <li><strong>JavaScript</strong> : Interactions, manipulation de la page, validation de formulaires.</li>
                         <li><strong>React</strong> : Création de composants réutilisables et gestion des états simples.</li>
@@ -66,7 +66,6 @@
                     </ul>
                 </div>
 
-                <!-- Bloc 2 : Backend-->
                 <div class="skills-card">
                     <div class="skills-header">
                         <span class="skills-num">02 /</span>
@@ -76,18 +75,17 @@
                         <li><strong>PHP</strong> : Pages dynamiques, formulaires, sessions.</li>
                         <li><strong>MySQL</strong> : Bases de données, requêtes, relations entre tables.</li>
                         <li><strong>Laravel</strong> : En cours d'apprentissage.</li>
-                        <li><strong>Gestion des données</strong> : Création, lecture, modification et suppression des données (CRUD),connexion à la base de données.</li>
+                        <li><strong>Gestion des données</strong> : Création, lecture, modification et suppression des données (CRUD), connexion à la base de données.</li>
                     </ul>
                 </div>
 
-                <!-- Bloc 3 : Outils & Méthode -->
                 <div class="skills-card">
                     <div class="skills-header">
                         <span class="skills-num">03 /</span>
-                        <h2>Outils & Méthodes</h2>
+                        <h2>Outils &amp; Méthodes</h2>
                     </div>
                     <ul class="skills-list">
-                        <li><strong>Git & GitHub</strong> : Branches, commits propres et hébergement sur GitHub.</li>
+                        <li><strong>Git &amp; GitHub</strong> : Branches, commits propres et hébergement sur GitHub.</li>
                         <li><strong>Figma</strong> : Lecture et intégration de maquettes.</li>
                         <li><strong>Qualité Web</strong> : Sites responsives, SEO de base, accessibilité.</li>
                         <li><strong>Méthode</strong> : Travail en équipe, suivi des tâches, respect des délais.</li>
@@ -101,12 +99,11 @@
     <footer>
         <div class="footer-content">
             <div class="inlo">
-                
+
                 <div>
                     <p><strong>Phos.dev</strong> - Développeuse web</p>
                 </div>
-                
-                
+
                 <div>
                     <div class="footer-links">
                         <a href="./index.html">Accueil</a>
@@ -115,18 +112,17 @@
                     </div>
 
                     <div class="footer-social">
-                        <a href="" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://github.com/saragnambakpo-sudo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/sara-gnambakpo-234871349" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         <a href="mailto:saragnambakpo@gmail.com">Email</a>
                     </div>
                 </div>
 
-                 <div class="blo">
+                <div class="blo">
                     <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
                     <p class="eco-note">Site optimisé en écoconception.</p>
                 </div>
             </div>
-           
         </div>
     </footer>
 

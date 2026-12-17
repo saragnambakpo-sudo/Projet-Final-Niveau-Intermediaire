@@ -3,39 +3,41 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projets | Sara - Portfolio</title>
+    <title>Projets | Phoebe Sara - Portfolio</title>
+    <meta name="description" content="Projets de Phoebe Sara, développeuse web Fullstack : BiblioSpace, Dépannage Express, CosyMart, StopScam et plus.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body onload="initialiser()">
     <header>
     <nav aria-label="Navigation principale">
         <div class="ens">
-            <div class="logos" >
-                <span ><code>&lt;/&gt;</code></span>
+            <div class="logos">
+                <span><code>&lt;/&gt;</code></span>
             </div>
             <div class="logo">
                 <a href="index.html">Phos<span>.dev</span></a>
             </div>
-        
         </div>
 
         <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+        <label for="menu-toggle" class="hamburger-button">
+            <span class="sr-only">Ouvrir le menu</span>
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </label>
 
         <ul class="nav-links">
-            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="index.html">Accueil</a></li>
             <li><a href="about.html">À propos</a></li>
             <li><a href="competences.html">Compétences</a></li>
-            <li><a href="projects.html" class="active">Projets</a></li>
+            <li><a href="projects.html" class="active" aria-current="page">Projets</a></li>
             <li><a href="contact.html">Contact</a></li>
 
-            <div id="maP" >
-                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
-            </div>
+            <li id="maP">
+                <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </li>
         </ul>
     </nav>
 </header>
@@ -47,44 +49,43 @@
                 <p class="lead">Une sélection de projets réels, de la plateforme complète à la vitrine. Chaque projet résout un besoin concret.</p>
             </div>
 
-            <!-- Grille de projets (2 colonnes pour laisser respirer le texte) -->
             <div class="projects-grid">
-                
+
                 <!-- Projet 1 -->
                 <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/bibliospace.png" alt="Aperçu de BiblioSpace" loading="lazy">
+                        <img class="capture" src="assets/images/biblio.webp" alt="Aperçu de BiblioSpace" width="400" height="180" loading="lazy">
                         <span class="project-category">Plateforme web</span>
                         <h2>BiblioSpace</h2>
                         <p>Gestion de bibliothèque : ajout de livres, gestion des emprunts, recherche et suivi des lecteurs.</p>
                         <div class="project-tags">
                             <span>HTML5</span>
-                            <span>CSS3 </span>
+                            <span>CSS3</span>
                             <span>JavaScript</span>
-                            <span>PHP</span> 
-                            <span>MySQL</span> 
+                            <span>PHP</span>
+                            <span>MySQL</span>
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <a href="https://github.com/saragnambakpo-sudo/Projet-intermediaire-bibliotheque-web2" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
                 </article>
+
                 <!-- Projet 2 -->
                 <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/depannage.png" alt="Aperçu de Dépannage Express" loading="lazy">
+                        <img class="capture" src="assets/images/depannage.webp" alt="Aperçu de Dépannage Express" width="400" height="180" loading="lazy">
                         <span class="project-category">Mise en relation (projet de soutenance)</span>
                         <h2>Dépannage Express</h2>
                         <p>Plateforme de mise en relation entre conducteurs en panne et mécaniciens les plus proches. En charge de la partie front-end.</p>
                         <div class="project-tags">
                             <span>React JS</span>
                             <span>Tailwind CSS</span>
-                            
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <a href="https://github.com/Depannage-Express/Depannage_Express" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
                 </article>
@@ -92,17 +93,17 @@
                 <!-- Projet 3 -->
                 <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/cosymart.png" alt="Aperçu de CosyMart" loading="lazy">
-                        <span class="project-category">E-Commerce / Vitrine</span>
+                        <img class="capture" src="assets/images/cosymart.webp" alt="Aperçu de CosyMart" width="400" height="180" loading="lazy">
+                        <span class="project-category">E-commerce / Vitrine</span>
                         <h2>CosyMart</h2>
-                        <p>Boutique en ligne : Catalogue produits, panier, page produit responsive.</p>
+                        <p>Boutique en ligne : catalogue de produits, panier, page produit responsive.</p>
                         <div class="project-tags">
                             <span>React JS</span>
                             <span>Tailwind CSS</span>
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <a href="https://github.com/saragnambakpo-sudo/CosyMart" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
                 </article>
@@ -110,7 +111,7 @@
                 <!-- Projet 4 -->
                 <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/stopscam.png" alt="Aperçu de StopScam" loading="lazy">
+                        <img class="capture" src="assets/images/stopscam.webp" alt="Aperçu de StopScam" width="400" height="180" loading="lazy">
                         <span class="project-category">Plateforme web</span>
                         <h2>StopScam</h2>
                         <p>Plateforme permettant de signaler les numéros, emails et liens suspects. Projet réalisé en binôme : partie back-end assurée par mon coéquipier, partie front-end par moi-même.</p>
@@ -119,27 +120,28 @@
                             <span>Tailwind CSS</span>
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <!-- À remplacer quand tu auras l'adresse : <a href="URL_DU_DEPOT" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a> -->
+                            <span class="prolinks btn-contour" role="link" aria-disabled="true">Code GitHub</span>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
                 </article>
 
                 <!-- Projet 5 -->
-                 <article class="project-card">
+                <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/coin.png" alt="Aperçu de Le Coin de l'Afrique" loading="lazy">
+                        <img class="capture" src="assets/images/coin.webp" alt="Aperçu de Le Coin de l'Afrique" width="400" height="180" loading="lazy">
                         <span class="project-category">Plateforme web / Vitrine</span>
                         <h2>Le Coin de l'Afrique</h2>
                         <p>Site vitrine pour un restaurant : menu, présentation, formulaire de réservation.</p>
                         <div class="project-tags">
-                            <span>HTML5 </span>
+                            <span>HTML5</span>
                             <span>CSS3</span>
                             <span>JavaScript</span>
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <a href="https://github.com/saragnambakpo-sudo/Le-Coin-de-l-Afrique" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
                 </article>
@@ -147,23 +149,23 @@
                 <!-- Projet 6 -->
                 <article class="project-card">
                     <div class="project-content">
-                        <img class="capture" src="assets/images/portfolio.png" alt="Aperçu de Portfolio" loading="lazy">
+                        <img class="capture" src="assets/images/portfolio.webp" alt="Aperçu de mon portfolio" width="400" height="180" loading="lazy">
                         <span class="project-category">Plateforme web</span>
                         <h2>Mon Portfolio</h2>
-                        <p>Conception intégrale de mon Portfolio.</p>
+                        <p>Conception intégrale de mon portfolio, avec formulaire de contact en PHP/MySQL.</p>
                         <div class="project-tags">
                             <span>HTML5</span>
-                            <span>CSS3 </span>
+                            <span>CSS3</span>
                             <span>JavaScript</span>
-                            <span>PHP</span> 
-                            <span>MySQL</span> 
+                            <span>PHP</span>
+                            <span>MySQL</span>
                         </div>
                         <div class="project-links">
-                            <a href="" class="prolinks btn-contour">Code GitHub</a>
-                            <a href="" class="prolinks">Voir le site</a>
+                            <a href="https://github.com/saragnambakpo-sudo/Projet-Final-Niveau-Intermediaire" target="_blank" rel="noopener noreferrer" class="prolinks btn-contour">Code GitHub</a>
+                            <span class="prolinks" role="link" aria-disabled="true">Bientôt en ligne</span>
                         </div>
                     </div>
-                </article>               
+                </article>
 
             </div>
         </section>
@@ -172,12 +174,11 @@
     <footer>
         <div class="footer-content">
             <div class="inlo">
-                
+
                 <div>
                     <p><strong>Phos.dev</strong> - Développeuse web</p>
                 </div>
-                
-                
+
                 <div>
                     <div class="footer-links">
                         <a href="./index.html">Accueil</a>
@@ -186,18 +187,17 @@
                     </div>
 
                     <div class="footer-social">
-                        <a href="" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://github.com/saragnambakpo-sudo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/sara-gnambakpo-234871349" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         <a href="mailto:saragnambakpo@gmail.com">Email</a>
                     </div>
                 </div>
 
-                 <div class="blo">
+                <div class="blo">
                     <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
                     <p class="eco-note">Site optimisé en écoconception.</p>
                 </div>
             </div>
-           
         </div>
     </footer>
 

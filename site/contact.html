@@ -3,40 +3,42 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contact | Sara - Portfolio</title>
+    <title>Contact | Phoebe Sara - Portfolio</title>
+    <meta name="description" content="Contactez Phoebe Sara, développeuse web basée à Parakou (Bénin), pour un poste, une mission ou une collaboration.">
     <link rel="stylesheet" href="css/style.css">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
 </head>
 <body onload="initialiser()">
 
     <header>
     <nav aria-label="Navigation principale">
         <div class="ens">
-            <div class="logos" >
-                <span ><code>&lt;/&gt;</code></span>
+            <div class="logos">
+                <span><code>&lt;/&gt;</code></span>
             </div>
             <div class="logo">
                 <a href="index.html">Phos<span>.dev</span></a>
             </div>
-        
         </div>
 
         <input type="checkbox" id="menu-toggle" class="menu-checkbox">
-        <label for="menu-toggle" class="hamburger-button" aria-label="Ouvrir le menu">
+        <label for="menu-toggle" class="hamburger-button">
+            <span class="sr-only">Ouvrir le menu</span>
             <span class="bar"></span>
             <span class="bar"></span>
             <span class="bar"></span>
         </label>
 
         <ul class="nav-links">
-            <li><a href="index.html" >Accueil</a></li>
+            <li><a href="index.html">Accueil</a></li>
             <li><a href="about.html">À propos</a></li>
             <li><a href="competences.html">Compétences</a></li>
-            <li><a href="projects.html" >Projets</a></li>
-            <li><a href="contact.html" class="active">Contact</a></li>
+            <li><a href="projects.html">Projets</a></li>
+            <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
 
-            <div id="maP" >
-                    <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
-            </div>
+            <li id="maP">
+                <button id="b1" onclick="basculerTheme()">Thème Sombre</button>
+            </li>
         </ul>
     </nav>
 </header>
@@ -46,25 +48,26 @@
             <div class="contact-intro">
                 <h1>Me contacter</h1>
                 <p class="lead">Développeuse web basée à Parakou, Bénin. <br> Je conçois des interfaces web claires, rapides et accessibles pour les entreprises et les projets qui veulent avoir une vraie présence en ligne.</p>
-                 <p class="lead">Vous avez un projet, une mission ou un poste à pourvoir ? Écrivez-moi, je réponds sous 24h.</p>
+                <p class="lead">Vous avez un projet, une mission ou un poste à pourvoir ? Écrivez-moi, je réponds sous 24h.</p>
             </div>
-
+            
+            <p id="retour-formulaire" class="retour" role="status" hidden></p>
+            
             <div class="contact-container">
-                <!-- Colonne Gauche : Le Formulaire -->
-                <form class="contact-form" action="#" method="POST">
+                <form class="contact-form" action="php/contact.php" method="POST">
                     <div class="form-group">
                         <label for="name">Nom complet</label>
-                        <input type="text" id="name" name="name" required placeholder="Diane BOKO">
+                        <input type="text" id="name" name="nom" required autocomplete="name" placeholder="Votre nom complet">
                     </div>
 
                     <div class="form-group">
                         <label for="email">Adresse email</label>
-                        <input type="email" id="email" name="email" required placeholder="votre@email.com">
+                        <input type="email" id="email" name="email" required autocomplete="email" placeholder="votre@email.com">
                     </div>
 
                     <div class="form-group">
-                        <label for="subject">Objet</label>
-                        <select name="subject" id="form-select">
+                        <label for="form-select">Objet</label>
+                        <select name="objet" id="form-select">
                             <option value="proposition">Proposition de poste</option>
                             <option value="collaboration">Collaboration</option>
                             <option value="autre">Autre</option>
@@ -79,30 +82,29 @@
                     <button type="submit" class="btn-submit">Envoyer le message</button>
                 </form>
 
-                <!-- Colonne Droite : Infos Directes -->
                 <div class="contact-info">
                     <div class="info-block">
-                        <h3>Localisation</h3>
-                        <p>Parakou, Bénin, Disponible à distance</p>
+                        <h2>Localisation</h2>
+                        <p>Parakou, Bénin. Disponible à distance.</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Disponibilité</h3>
-                        <p>Ouverte aux opportunités : CDI, CDD, Mission web.</p>
+                        <h2>Disponibilité</h2>
+                        <p>Ouverte aux opportunités : CDI, CDD, missions web.</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Réponse</h3>
-                        <p>Réponse sous 24h ouvrées</p>
+                        <h2>Réponse</h2>
+                        <p>Réponse sous 24h ouvrées.</p>
                     </div>
 
                     <div class="info-block">
-                        <h3>Sur le web</h3>
+                        <h2>Sur le web</h2>
                         <div class="social-links">
-                            <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-                            <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
+                            <a href="https://github.com/saragnambakpo-sudo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="https://www.linkedin.com/in/sara-gnambakpo-234871349" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         </div>
-                        <a href="../Phos-CV.pdf" class="btn-submittele" target="_blank">Télécharger mon CV</a>
+                        <a href="assets/Phos-CV.pdf" class="btn-submittele" download>Télécharger mon CV</a>
                     </div>
                 </div>
             </div>
@@ -112,12 +114,11 @@
     <footer>
         <div class="footer-content">
             <div class="inlo">
-                
+
                 <div>
                     <p><strong>Phos.dev</strong> - Développeuse web</p>
                 </div>
-                
-                
+
                 <div>
                     <div class="footer-links">
                         <a href="./index.html">Accueil</a>
@@ -126,18 +127,17 @@
                     </div>
 
                     <div class="footer-social">
-                        <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
-                        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                        <a href="https://github.com/saragnambakpo-sudo" target="_blank" rel="noopener noreferrer">GitHub</a>
+                        <a href="https://www.linkedin.com/in/sara-gnambakpo-234871349" target="_blank" rel="noopener noreferrer">LinkedIn</a>
                         <a href="mailto:saragnambakpo@gmail.com">Email</a>
                     </div>
                 </div>
 
-                 <div class="blo">
+                <div class="blo">
                     <p>&copy; 2026 Phos.dev Tous droits réservés.</p>
                     <p class="eco-note">Site optimisé en écoconception.</p>
                 </div>
             </div>
-           
         </div>
     </footer>
 
